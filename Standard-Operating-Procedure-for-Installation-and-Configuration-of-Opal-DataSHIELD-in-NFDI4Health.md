@@ -1,3 +1,5 @@
+![nfdi4health](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/3bb78e13-5415-4e32-8a70-e17ea174f809)
+
 NFDI4Health (National Research Data Infrastructure for personal health data)
 
 DFG project number: [442326535](https://gepris.dfg.de/gepris/projekt/442326535?language=en)
@@ -102,23 +104,24 @@ During this step you will be asked to set a strong password, which you will need
     https://<host>:8843
     ```
 8)	The first site you will see is the login page. Sign in with ‘administrator’ as username and the Opal password you set previously.
-![image](https://github.com/sofiasiamp/opal-datashield/assets/104575409/b51337cb-69c8-4d3f-b1f4-e8b7bcba0ad1)
+
+![image_001](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/91f06df2-a152-4ae2-b3d4-f97864473479)
 
 
 #### Database Configuration
 
 9)	Go to “Administration” > “Databases”. In the "Identifiers Database" section, click on "Register" and select the database type that you set up (“SQL” or “MongoDB”). Input information for the database: provide the name of the database along with connection information (URL, username, and password) and save the settings. Do the same for the “Data Databases”. Upon successful configuration a notification in blue box pop ups saying “Connection successful”.
 
-![image](https://github.com/sofiasiamp/opal-datashield-sop/assets/104575409/e1b0231b-2d61-4169-af6c-8822b4afee53)
-![image](https://github.com/sofiasiamp/opal-datashield-sop/assets/104575409/5b6f9943-fc18-478b-9b46-b4204ebde5a8)
-
+![image_002](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/9efe16db-795b-49f0-b989-97dd6b153f59)
+![image_003](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/78189675-5f5f-4e17-80c8-d453e08349d6)
 
 
 #### Installing DataSHIELD packages
 
 10) Go to “Adminstration”>”DataSHIELD”. Click on “Add Package”, choose the option ‘Install all DataSHIELD packages’ and click ‘Install’.The DataSHIELD packages should now appear in the list and the “Methods” section should be populated with entries. The initial set up is now complete.
 
-![image](https://github.com/sofiasiamp/opal-datashield-sop/assets/104575409/0068bf38-70d8-4049-b564-f0eee027dd90)
+![image_004](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/32ef9929-21b9-4992-803c-0baf7ee2d09f)
+
 
 
 #### Upgrade
@@ -221,9 +224,9 @@ These two files need to be uploaded before they can be imported. The files need 
 
 From the "Dashboard" page, click on "Manage Files": Navigate to the directory where the data file will be uploaded. Click on the "Upload" button; this will open a "File Upload" window which allows you to select a file to upload from your computer. Click on "Choose File" and select the data dictionary file (*-dictionary.xlsx). Once done, click on the "Upload" button. Do the same with the data source file (*.csv).
 
-![image](https://github.com/sofiasiamp/opal-datashield-sop/assets/104575409/f4c29ae7-a3ae-4905-8298-6a527446e162)
+![image_005](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/ca4dc70d-d8bf-4e8d-a04a-54b622ce2f2f)
+![image_006](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/1015f14d-a666-4c9b-82a0-95d4f8042925)
 
-![image](https://github.com/sofiasiamp/opal-datashield-sop/assets/104575409/702ea792-d022-497b-ad50-49c20e3e42a8)
 
 ## Creating a project
 In Opal, a project is a workspace for managing data. It is required to create a project before importing data into Opal.
@@ -235,24 +238,29 @@ In Opal, a project is a workspace for managing data. It is required to create a 
     - Select name of database created by the installation for default storage.
     - Optionally enter the project title and description
     - “Save” the project.
-    - ![image](https://github.com/sofiasiamp/opal-datashield-sop/assets/104575409/d7fd77fa-ea1b-4e0e-bcc4-8d306de038d3)
-    - ![image](https://github.com/sofiasiamp/opal-datashield-sop/assets/104575409/f5b24676-1e68-49bd-99e2-4fff2fc442d5)
+
+![image_007](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/8baf4d72-f8d1-48ee-ba7a-3e21071b6ace)
+![image_008](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/f973f8f7-cb83-41ce-8416-862a32487b13)
 
 
 ## Importing the dataset
 4)	Go to this project’s table section.
-5)	Click on “Add Table” and select “Add/update” from dictionary…”.                                                                                                                                                                                                                                                     ![image](https://github.com/sofiasiamp/opal-datashield-sop/assets/104575409/b6c1b02f-865a-4ff0-b7ac-9e00ce8cfb65)
+5)	Click on “Add Table” and select “Add/update” from dictionary…”.                                                                                                                                                                                                                                                     
+![image_009](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/88e57088-1fa6-44eb-8103-ecb75d47733a)
 
 6)	In the “Add/Update Tables” popup window:
     - Click on “Browse”. In the “File Selector” pop-up window:
     - Go to the projects section and click on the project name.
     - Choose the previously uploaded dictionary file *-dictionary.xlsx by ticking the checkbox to the left of the file name and click on “Select”. 
-    - ![image](https://github.com/sofiasiamp/opal-datashield-sop/assets/104575409/8ad2c5aa-dd99-4a00-9966-0581bbae4eb9)
+![image_010](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/2c194f0a-2bf8-4565-93de-b44028b3fc3b)
+
     - Click on “Next”. 
 7) In the window choose the dataset file (in csv format) and click on “Finish”.
-    ![image](https://github.com/sofiasiamp/opal-datashield-sop/assets/104575409/e0478894-133b-4d6a-83e0-13f4defee313)
+![image_011](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/75173288-d546-44f3-bbd2-94f6bec86f53)
+
     The imported table should appear now in the project’s table section. 
-    - ![image](https://github.com/sofiasiamp/opal-datashield-sop/assets/104575409/c5b23002-6f6b-4395-8e48-e29cd32f3b85)
+    - ![image_012](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/5af8c8b2-3b57-4165-a40f-27bd8c5c4031)
+
 
 8)	Click on “Import” (the second one in the button group on the right) in tables section.
 9)	In the “Import Data” pop-up window:
@@ -261,20 +269,24 @@ In Opal, a project is a workspace for managing data. It is required to create a 
     - In the “File Selector” popup window:
       - Go to the projects section and click on the project name.
       - Choose the previously uploaded CSV data file by ticking the checkbox to the left of the file name and click on “Select”.
-      - ![image](https://github.com/sofiasiamp/opal-datashield-sop/assets/104575409/e3b48151-6aca-43a3-8101-07e51f4c08f1)
+      - ![image_013](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/f2c94ebe-de8e-43d3-ab0c-1cd9ce8cfa61)
 
     - Enter the name of the table (as described in the data dictionary) in destination table and click on “Next”.
-    - ![image](https://github.com/sofiasiamp/opal-datashield-sop/assets/104575409/c0c6d821-14b2-442b-8c2e-a4da003c6f39)
+    - ![image_014](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/b9c7afbb-c9ab-435e-85ac-637c61055cd3)
 
     - Click on “Next “in the next window with default settings. 
     - Tick the checkbox to the left of the test table and click on “Next”. 
-    - ![image](https://github.com/sofiasiamp/opal-datashield-sop/assets/104575409/7479c03d-0c8d-474d-87fc-66b8c1a90c81)
+    - ![image_015](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/fb31840f-5a37-4da2-b4f5-fb7e5a8bbe15)
 
     - Click on “Finish”.
-    - ![image](https://github.com/sofiasiamp/opal-datashield-sop/assets/104575409/9db4efee-5642-4771-950a-5a9fbbe4b49a)
+    - ![image_016](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/91a9e43d-6934-443b-ac33-81de3ea08699)
+
 
   10) Data importation is completed. You can see the data by clicking on the table test in the table section of the projects page.
-      ![image](https://github.com/sofiasiamp/opal-datashield-sop/assets/104575409/779c338c-1f9d-417a-995e-de38d97bd2ab)
+      
+
+![image_017](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/b73486cb-3af5-4d45-be8f-93f06000a559)
+
 
 # Next steps
 Once the initial set up Opal/DataSHIELD and you have imported the dataset successfully, the next step is “Creating Users and Setting DataSHIELD permissions”. This section will be updated here with the progression of the pilot projects that are planned in NFDI4Health.
