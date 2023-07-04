@@ -1,4 +1,5 @@
-![nfdi4health](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/3bb78e13-5415-4e32-8a70-e17ea174f809)
+![nfdi4health](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/3bb78e13-5415-4e32-8a70-e17ea174f809) ![MDC_logo_V1_RGB-blau](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/64eebbad-d1eb-467c-a304-340ff131ba6e)
+
 
 **NFDI4Health (National Research Data Infrastructure for personal health data)**, _T3.7 “Distributed data analysis infrastructure”_
 
