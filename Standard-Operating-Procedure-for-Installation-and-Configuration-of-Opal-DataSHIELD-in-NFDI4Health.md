@@ -1,4 +1,6 @@
-![nfdi4health](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/3bb78e13-5415-4e32-8a70-e17ea174f809)![MDC_logo_V1_RGB-blau](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/64eebbad-d1eb-467c-a304-340ff131ba6e)
+
+![nfdi4health](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/34b74a6e-dc43-42b0-a6bb-fc0f1fb9f231)
+![MDC_logo_V1_RGB-blau](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/61fda7d1-e589-4c93-863b-5971f405b0c6)
 
 
 **NFDI4Health (National Research Data Infrastructure for personal health data)**, _T3.7 “Distributed data analysis infrastructure”_
@@ -36,7 +38,7 @@ This SOP is for internal use within NFDI4Health and will get updated with the pr
 
 OBiBa software are open source and made available under the GPL3 licence. OBiBa software are free of charge.
 
-The work presented herein was made possible using the OBiBa suite ([www.obiba.org](http://www.obiba.org/)), a software suite developed by Maelstrom Research ([www.maelstrom-research.org](http://www.maelstrom-research.org/)) and Epigeny ([www.epigeny.io](http://www.epigeny.io/))
+**The work presented herein was made possible using the OBiBa suite ([www.obiba.org](http://www.obiba.org/)), a software suite developed by Maelstrom Research ([www.maelstrom-research.org](http://www.maelstrom-research.org/)) and Epigeny ([www.epigeny.io](http://www.epigeny.io/))**
 
 ## Installation and Configuration of Opal/DataSHIELD
 ### Server Hardware Requirements
