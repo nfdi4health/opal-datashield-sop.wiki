@@ -17,7 +17,8 @@ Tobias Pischon
 Sofia Maria Siampani (SofiaMaria.Siampani@mdc-berlin.de)
 
 **Affiliation:**
-Max-Delbrück-Centrum für Molekulare Medizin (MDC)
+Molecular Epidemiology Research Group, Max Delbrück Centrum for Molekulare Medizin, Berlin, Germany
+(Epidemiologie@mdc-berlin.de)
 
 **Version:**
 2.0
