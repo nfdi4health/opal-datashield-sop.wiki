@@ -65,7 +65,7 @@ The person who is setting up Opal/DataSHIELD needs to have administrative rights
 ## Native Installation
 ### Server Software Requirements
 
-1)	Install Java 8 if it’s not already installed. For installing JDK 8 for your operating system, reference: https://openjdk.org/install/.  
+1)	Install Java 21 if it’s not already installed. For installing JDK 21 for your operating system, reference: [https://www.oracle.com/java/technologies/downloads/?er=221886#java21](https://www.oracle.com/java/technologies/downloads/?er=221886#java21).
 2)	Install and configure the database[^3] : Opal uses a database for storing data. Currently the supported SQL database engines are MySQL, MariaDB and PostgreSQL. Here we are suggesting MySQL >= 5.5.x but the other supported databases also work.
     - Reference for installing MySQL based on your operating system: https://dev.mysql.com/downloads/mysql/.
     - For Post-installation Set up and Testing follow this: https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/default-privileges.html
