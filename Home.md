@@ -317,7 +317,16 @@ The users have to get access to functions provided by DataSHIELD. Take the follo
 Now all the members of the group are allowed to execute the provided methods. The access can be revoked at any time.
 
 ## Setting Data Permissions
+To make data visible for analyses, access privileges for the table have to be configured:
+1.	Go to the project page, “Tables” section, 
+2.	Go to the tables page, 
+3.	On the “Permissions” tab, click “Add” and select "Add user permission"/“Add group permission”,
+4.	Enter the name of the use/group,
+5.	Leave the default permission of “View dictionary and summaries”, and submit.
 
+<img width="503" alt="Screenshot 2024-11-27 at 11 19 14" src="https://github.com/user-attachments/assets/1cca5ff8-86a3-44ea-878b-7175db850d75">
+
+After saving the settings, all the group users get the ability to run DataSHIELD Methods on the table data.
 
 [^1]: https://www.obiba.org/pages/products/opal/
 [^2]: https://opaldoc.obiba.org/en/latest/
