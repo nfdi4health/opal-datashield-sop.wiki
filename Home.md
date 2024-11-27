@@ -22,10 +22,10 @@ Molecular Epidemiology Research Group, Max Delbrück Centrum for Molekulare Medi
 (Epidemiologie@mdc-berlin.de)
 
 **Version:**
-2.0
+3.0
 
 **Last updated:**
-17.07.2023
+27.11.2024
 
 
 ***
@@ -106,16 +106,17 @@ During this step you will be asked to set a strong password, which you will need
     https://<host>:8843
     ```
 8)	The first site you will see is the login page. Sign in with ‘administrator’ as username and the Opal password you set previously.
-
-![image_001](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/91f06df2-a152-4ae2-b3d4-f97864473479)
+<img width="598" alt="Screenshot 2024-11-27 at 10 20 32" src="https://github.com/user-attachments/assets/40f7161c-2f04-4ca3-a1e7-b38871949868">
 
 
 #### Database Configuration
 
 9)	Go to “Administration” > “Databases”. In the "Identifiers Database" section, click on "Register" and select the database type that you set up (“SQL” or “MongoDB”). Input information for the database: provide the name of the database along with connection information (URL, username, and password) and save the settings. Do the same for the “Data Databases”. Upon successful configuration a notification in blue box pop ups saying “Connection successful”.
 
-![image_002](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/9efe16db-795b-49f0-b989-97dd6b153f59)
-![image_003](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/78189675-5f5f-4e17-80c8-d453e08349d6)
+<img width="500" alt="Screenshot 2024-11-27 at 10 23 59" src="https://github.com/user-attachments/assets/88bd080b-7f61-40ea-a297-3ea70b88179a">
+
+<img width="499" alt="Screenshot 2024-11-27 at 10 25 39" src="https://github.com/user-attachments/assets/e1b7b463-94f3-40d4-b36d-06446ed5dff3">
+
 
 
 #### Installing DataSHIELD packages
@@ -290,9 +291,32 @@ In Opal, a project is a workspace for managing data. It is required to create a 
 ![image_017](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/b73486cb-3af5-4d45-be8f-93f06000a559)
 
 
-# Next steps
-Once the initial set up Opal/DataSHIELD and you have imported the dataset successfully, the next step is “Creating Users and Setting DataSHIELD permissions”. This section will be updated here with the progression of the pilot projects that are planned in NFDI4Health.
+# Creating Users and Setting DataSHIELD permissions
+## Creating an Opal user
+Once your harmonized dataset is imported, the researchers have to be given permissions for performing federated analysis.
 
+1. Open Opal web interface and login as administrator, 
+2. Go to the “Administrator” page, and click on “Users and Groups” section,
+3. Click “Add User” and select “Add user with password”.
+<img width="798" alt="Screenshot 2024-11-27 at 10 42 29" src="https://github.com/user-attachments/assets/2229481c-89d8-420f-9c4f-9d6e69e96bb9">
+
+4. Enter a login name, the password and optionally a group name the user will be a member of (if the group does not exist a new one will be created), and save. The password must be at least 8 characters long, including one digit, one uppercase letter, one lowercase letter, one special character (e.g., @#$%^&+=!), and no white space.
+
+<img width="498" alt="Screenshot 2024-11-27 at 10 49 44" src="https://github.com/user-attachments/assets/80fa5ff4-327e-4b67-8b53-6e7333805468">
+
+To add more users, repeat the steps above.
+
+## Setting DataSHIELD permissions
+The users have to get access to functions provided by DataSHIELD. Take the following steps to set it up:
+1.	Go back to the “Administrator” page and click on “DataSHIELD” section,  
+2.	Click “Add Permission” in the “Permissions” section, and select "Add user permission"/“Add group permission”, depending on your setup earlier. 
+3.	Type the name of the user/group you defined, 
+5.	Leave the default selection of “Use” and save.
+<img width="498" alt="Screenshot 2024-11-27 at 10 49 44" src="https://github.com/user-attachments/assets/7a7e57ec-4d45-413a-96ea-f5182ff5e5f2">
+
+Now all the members of the group are allowed to execute the provided methods. The access can be revoked at any time.
+
+## Setting Data Permissions
 
 
 [^1]: https://www.obiba.org/pages/products/opal/
