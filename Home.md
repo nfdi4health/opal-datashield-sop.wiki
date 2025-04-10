@@ -22,10 +22,10 @@ Molecular Epidemiology Research Group, Max Delbrück Centrum for Molekulare Medi
 (Epidemiologie@mdc-berlin.de)
 
 **Version:**
-3.0
+3.1
 
 **Last updated:**
-27.11.2024
+10.04.2025
 
 
 ***
@@ -219,76 +219,70 @@ Change the docker image version and restart the docker container. If the opal-ho
 
 # Importing the dataset
 After the harmonization process, you will end up having two files:
-1.	a data dictionary in an xls/xlsx format
-2.	a harmonized dataset in a CSV format
-
-## Uploading the dataset and data dictionary
-These two files need to be uploaded before they can be imported. The files need to be accessible from the Opal server. For that purpose, Opal has a "file system" where the data files can be uploaded.
-
-From the "Dashboard" page, click on "Manage Files": Navigate to the directory where the data file will be uploaded. Click on the "Upload" button; this will open a "File Upload" window which allows you to select a file to upload from your computer. Click on "Choose File" and select the data dictionary file (*-dictionary.xlsx). Once done, click on the "Upload" button. Do the same with the data source file (*.csv).
-
-![image_005](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/ca4dc70d-d8bf-4e8d-a04a-54b622ce2f2f)
-![image_006](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/1015f14d-a666-4c9b-82a0-95d4f8042925)
+1.	a data dictionary in an xls/xlsx format e.g. STUDYNAME_PX_DD.xlsx
+2.	a harmonized dataset in a CSV format e.g. STUDYNAME_PX_harmonized.csv
 
 
 ## Creating a project
 In Opal, a project is a workspace for managing data. It is required to create a project before importing data into Opal.
 
 1)	Go to the “Projects” page.
-2)	Click on “Add Project” button. 
+2)	Click on the “+” button. 
 3)	In the “Add Project” popup window:
     - Enter the name of the project “NFDI4Health”
     - Select name of database created by the installation for default storage.
     - Optionally enter the project title and description
     - “Save” the project.
 
-![image_007](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/8baf4d72-f8d1-48ee-ba7a-3e21071b6ace)
-![image_008](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/f973f8f7-cb83-41ce-8416-862a32487b13)
+
+<img width="539" alt="Screenshot 2025-04-10 at 17 10 57" src="https://github.com/user-attachments/assets/681fe335-2679-4f7a-b365-01de0a86406c" />
+
+
+## Uploading the dataset and data dictionary
+4)	These two files need to be uploaded before they can be imported. For that purpose, Opal has a "file system" where the data files can be uploaded. From the "Dashboard" page, click on "Files": Navigate to the projects/NFDI4Health directory. Click on the "Upload" button; this will open an "Upload" window which allows you to select a file to upload from your computer. Click on "Choose File" and select the data dictionary (STUDYNAME_PX_DD.xlsx) and the dataset files(STUDYNAME_PX_harmonized.csv). Once done, click on the "ADD" button. 
+
+
+<img width="1154" alt="Screenshot 2025-04-10 at 17 17 28" src="https://github.com/user-attachments/assets/cc8b3d17-2e8b-475d-ae35-da081b38b5df" />
 
 
 ## Importing the dataset
-4)	Go to this project’s table section.
-5)	Click on “Add Table” and select “Add/update” from dictionary…”.                                                                                                                                                                                                                                                     
-![image_009](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/88e57088-1fa6-44eb-8103-ecb75d47733a)
+5)	Go to this project’s table section.
+6)	Click on “+” and select “Add/update some tables”                                                                                                                                                                                                                                                     
 
-6)	In the “Add/Update Tables” popup window:
-    - Click on “Browse”. In the “File Selector” pop-up window:
-    - Go to the projects section and click on the project name.
-    - Choose the previously uploaded dictionary file *-dictionary.xlsx by ticking the checkbox to the left of the file name and click on “Select”. 
-![image_010](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/2c194f0a-2bf8-4565-93de-b44028b3fc3b)
-
-    - Click on “Next”. 
-7) In the window choose the dataset file (in csv format) and click on “Finish”.
-![image_011](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/75173288-d546-44f3-bbd2-94f6bec86f53)
-
-    The imported table should appear now in the project’s table section. 
-    - ![image_012](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/5af8c8b2-3b57-4165-a40f-27bd8c5c4031)
+<img width="1462" alt="Screenshot 2025-04-10 at 17 19 02" src="https://github.com/user-attachments/assets/57ae02f1-8087-4016-9fff-842fd817741c" />
 
 
-8)	Click on “Import” (the second one in the button group on the right) in tables section.
+7)	In the popup window:
+    - Choose the previously uploaded dictionary file STUDYNAME_PX_DD.xlsx by ticking the checkbox to the left of the file name and click on “SELECT”. 
+
+<img width="966" alt="Screenshot 2025-04-10 at 17 19 17" src="https://github.com/user-attachments/assets/8997b3c1-bf9e-4052-ab96-6a162673a459" />
+ 
+
+The imported data dictionary should appear now in the project’s table section. 
+
+
+
+8)	Click on “Import” in tables section and "Import from file"
+<img width="1159" alt="Screenshot 2025-04-10 at 17 19 42" src="https://github.com/user-attachments/assets/e8cb7058-1357-4f5e-97fd-121afde553e6" />
+
 9)	In the “Import Data” pop-up window:
-    - Select CSV data format and click on “Next”.
-    - Click on “Browse”.
-    - In the “File Selector” popup window:
-      - Go to the projects section and click on the project name.
-      - Choose the previously uploaded CSV data file by ticking the checkbox to the left of the file name and click on “Select”.
-      - ![image_013](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/f2c94ebe-de8e-43d3-ab0c-1cd9ce8cfa61)
+	- Select CSV data format.
+	- Choose the previously uploaded CSV data file (STUDYNAME_PX_harmonized) by ticking the checkbox to the left of the file name and click on “Select”.
 
-    - Enter the name of the table (as described in the data dictionary) in destination table and click on “Next”.
-    - ![image_014](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/b9c7afbb-c9ab-435e-85ac-637c61055cd3)
+<img width="1180" alt="Screenshot 2025-04-10 at 17 19 58" src="https://github.com/user-attachments/assets/c78ef5f7-bb42-4a87-8d5f-eb430b28b616" />
 
-    - Click on “Next “in the next window with default settings. 
-    - Tick the checkbox to the left of the test table and click on “Next”. 
-    - ![image_015](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/fb31840f-5a37-4da2-b4f5-fb7e5a8bbe15)
+   - Enter the name of the table (STUDYNAME_PX) in destination table and click on “CONTINUE”.
 
-    - Click on “Finish”.
-    - ![image_016](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/91a9e43d-6934-443b-ac33-81de3ea08699)
+<img width="744" alt="Screenshot 2025-04-10 at 17 20 48" src="https://github.com/user-attachments/assets/8e4e4672-cfa1-4f3b-a5d1-f86537c57473" />
 
+- "Preview" the data and ensure that the value type is not Text.
 
-  10) Data importation is completed. You can see the data by clicking on the table test in the table section of the projects page.
-      
+<img width="744" alt="Screenshot 2025-04-10 at 17 20 58" src="https://github.com/user-attachments/assets/7decdc7d-6301-4e4f-9013-8d29abc63103" />
 
-![image_017](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/b73486cb-3af5-4d45-be8f-93f06000a559)
+  10) Data importation is completed. Check for the green status. You can see the data by clicking on the table.
+     
+<img width="1166" alt="Screenshot 2025-04-10 at 17 21 25" src="https://github.com/user-attachments/assets/a1d49de8-e77b-4c75-8379-29a2eb09d574" />
+
 
 
 # Creating Users and Setting DataSHIELD permissions
