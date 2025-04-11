@@ -232,7 +232,7 @@ In Opal, a project is a workspace for managing data. It is required to create a 
     - Enter the name of the project “NFDI4Health”
     - Select name of database created by the installation for default storage.
     - Optionally enter the project title and description
-    - “Save” the project.
+    - “ADD” the project.
 
 
 <img width="539" alt="Screenshot 2025-04-10 at 17 10 57" src="https://github.com/user-attachments/assets/681fe335-2679-4f7a-b365-01de0a86406c" />
