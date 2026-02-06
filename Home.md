@@ -121,10 +121,11 @@ During this step you will be asked to set a strong password, which you will need
 
 #### Installing DataSHIELD packages
 
-10) Go to “Adminstration”>”DataSHIELD”. Click on “Add Package”, choose the option ‘Install all DataSHIELD packages’ and click ‘Install’.The DataSHIELD packages should now appear in the list and the “Methods” section should be populated with entries. The initial set up is now complete.
+10) Go to “Adminstration”>"General Settings" and edit the configuration section. Enable the "Allow R packages management" and click "Save".
 
-![image_004](https://github.com/nfdi4health/opal-datashield-sop/assets/104575409/32ef9929-21b9-4992-803c-0baf7ee2d09f)
+11) Go to “Adminstration”>”DataSHIELD” and click on “Install”>"Install R package". Choose the option ‘CRAN’ and write the name of the desired package in the field below (e.g. dsBase). Click ‘Install’ and wait for a couple of seconds. The DataSHIELD package should now appear in the list and the "Aggregate" tab in the “Profiles” should be populated with entries. The initial set up is now complete.
 
+![image_004](https://github.com/user-attachments/assets/a8374758-122d-4d07-97e5-8c22ebbb39c8)
 
 
 #### Upgrade
