@@ -124,9 +124,9 @@ During this step you will be asked to set a strong password, which you will need
 
 10) Go to “Adminstration”>"General Settings" and edit the configuration section. Enable the "Allow R packages management" and click "Save".
 
-11) Go to “Adminstration”>”DataSHIELD” and click on “Install”>"Install R package". Choose the option ‘CRAN’ and write the name of the desired package in the field below (e.g. dsBase). Click ‘Install’ and wait for a couple of seconds. The DataSHIELD package should now appear in the list and the "Aggregate" tab in the “Profiles” section should be populated with entries. The initial set up is now complete.
+11) Go to “Adminstration”>”DataSHIELD” and click on “Install”>"Install R package". Currently there are two options available, via CRAN (a.) and via github (b.). Choose the option ‘CRAN’ and write the name of the desired package in the field below (e.g. dsBase). Click ‘Install’ and wait for a couple of seconds. The DataSHIELD package should now appear in the list and the "Aggregate" tab in the “Profiles” section should be populated with entries. The initial set up is now complete.
 
-![image_004](https://github.com/user-attachments/assets/a8374758-122d-4d07-97e5-8c22ebbb39c8)
+![cran_github](https://github.com/user-attachments/assets/8c63ec16-05d4-4d97-8c48-7f8945852dc7)
 
 
 #### Upgrade
