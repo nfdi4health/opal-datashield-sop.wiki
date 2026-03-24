@@ -148,7 +148,6 @@ OBiBa is an early adopter of the Docker technology, providing its own images fro
 1)	Install Docker[^7] and create an account. 
 2)	Open a text editor (e.g. Notepad) on your machine and paste the following: 
 ```
-version: '3' 
 services: 
   opal: 
     image: obiba/opal:latest 
@@ -202,7 +201,7 @@ services:
 4)	Save the file as “docker-compose.yml”. 
 5)	Open the command line in your machine and run the following command in the directory where the docker-compose.yml file is stored.
 ```
-docker-compose -f docker-compose.yml up -d
+docker compose -f docker-compose.yml up -d
 ```
 This will create and configure the Opal server, the MySQL databases, a DataSHIELD ready R server and all useful plugins.
 6)	Set up Reverse Proxy Configuration (e.g. Apache[^5]) and replace Opal’s default certificate with a valid one in order to match your institute’s security needs.
