@@ -306,11 +306,11 @@ The users have to get access to functions provided by DataSHIELD. Take the follo
 1.	Go back to the “Administration” page and click on “DataSHIELD” section,  
 2.	Click “Add Permission” in the “Permissions” section, and select "Add user permission"/“Add group permission”, depending on your setup earlier. 
 3.	Type the name of the user/group you defined, 
-5.	Leave the default selection of “Use” and save.
+5.	Leave the default selection of “Use DataSHIELD service” and save.
 
 <img width="504" height="358" alt="perimission_datashield" src="https://github.com/user-attachments/assets/ee2d557d-9370-4888-b4fd-0619f0c7c96e" />
 
-Now all the members of the group are allowed to execute the provided methods. The access can be revoked at any time.
+In case the “Add group permission” was selected earlier, now all the members of the group are allowed to execute the provided methods. The access can be revoked at any time.
 
 ## Setting Data Permissions
 To make data visible for analyses, access privileges for the table have to be configured:
