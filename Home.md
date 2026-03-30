@@ -267,7 +267,7 @@ The imported data dictionary should appear now in the project’s table section.
 <img width="1159" alt="Screenshot 2025-04-10 at 17 19 42" src="https://github.com/user-attachments/assets/e8cb7058-1357-4f5e-97fd-121afde553e6" />
 
 9)	In the “Import Data” pop-up window:
-	- Select CSV data format.
+	- Select CSV data format and click on "CONTINUE".
 	- Choose the previously uploaded CSV data file (STUDYNAME_PX_harmonized) by ticking the checkbox to the left of the file name and click on “Select”.
 
 <img width="1180" alt="Screenshot 2025-04-10 at 17 19 58" src="https://github.com/user-attachments/assets/c78ef5f7-bb42-4a87-8d5f-eb430b28b616" />
