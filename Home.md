@@ -291,7 +291,7 @@ The imported data dictionary should appear now in the project’s table section.
 Once your harmonized dataset is imported, the researchers have to be given permissions for performing federated analysis.
 
 1. Open Opal web interface and login as administrator, 
-2. Go to the “Administrator” page, and click on “Users and Groups” section,
+2. Go to the “Administration” page, and click on “Users and Groups” section,
 3. Click “Add User” and select “Add user with password”.
 <img width="798" alt="Screenshot 2024-11-27 at 10 42 29" src="https://github.com/user-attachments/assets/2229481c-89d8-420f-9c4f-9d6e69e96bb9">
 
