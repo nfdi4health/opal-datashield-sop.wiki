@@ -254,7 +254,7 @@ In Opal, a project is a workspace for managing data. It is required to create a 
 
 
 7)	In the popup window:
-    - Choose the previously uploaded dictionary file STUDYNAME_PX_DD.xlsx by ticking the checkbox to the left of the file name and click on “SELECT”. 
+    - Choose the previously uploaded dictionary file STUDYNAME_PX_DD.xlsx by ticking the checkbox to the left of the file name and click on “SELECT” and then "ADD". 
 
 <img width="966" alt="Screenshot 2025-04-10 at 17 19 17" src="https://github.com/user-attachments/assets/8997b3c1-bf9e-4052-ab96-6a162673a459" />
  
