@@ -248,7 +248,7 @@ In Opal, a project is a workspace for managing data. It is required to create a 
 
 ## Importing the dataset
 5)	Go to this project’s table section.
-6)	Click on “+” and select “Add/update some tables”                                                                                                                                                                                                                                                     
+6)	Click on “+”, select “Add/update some tables” and click the "select" button of the pop up window.                                                                                                                                                                                                                                                    
 
 <img width="1462" alt="Screenshot 2025-04-10 at 17 19 02" src="https://github.com/user-attachments/assets/57ae02f1-8087-4016-9fff-842fd817741c" />
 
