@@ -315,9 +315,9 @@ In case the “Add group permission” was selected earlier, now all the members
 ## Setting Data Permissions
 To make data visible for analyses, access privileges for the table have to be configured:
 1.	Go to the project page, “Tables” section, 
-2.	Go to the tables page, 
-3.	On the “Permissions” tab on the left sidebar, click “Add” and select "Add user permission"/“Add group permission”,
-4.	Enter the name of the use/group,
+2.	Go to the tables page by clicking on the table, 
+3.	On the “Permissions” tab, click “Add” and select "Add user permission"/“Add group permission”,
+4.	Enter the name of the user/group,
 5.	Leave the default permission of “View dictionary and summaries”, and submit.
 
 <img width="503" alt="Screenshot 2024-11-27 at 11 19 14" src="https://github.com/user-attachments/assets/1cca5ff8-86a3-44ea-878b-7175db850d75">
