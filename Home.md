@@ -297,17 +297,18 @@ Once your harmonized dataset is imported, the researchers have to be given permi
 
 4. Enter a login name, the password and optionally a group name the user will be a member of (if the group does not exist a new one will be created), and save. The password must be at least 8 characters long, including one digit, one uppercase letter, one lowercase letter, one special character (e.g., @#$%^&+=!), and no white space.
 
-<img width="498" alt="Screenshot 2024-11-27 at 10 49 44" src="https://github.com/user-attachments/assets/80fa5ff4-327e-4b67-8b53-6e7333805468">
+<img width="504" height="375" alt="add_user" src="https://github.com/user-attachments/assets/0da9e315-6ff0-41cc-b40d-2bf9191e4b35" />
 
 To add more users, repeat the steps above.
 
 ## Setting DataSHIELD permissions
 The users have to get access to functions provided by DataSHIELD. Take the following steps to set it up:
-1.	Go back to the “Administrator” page and click on “DataSHIELD” section,  
+1.	Go back to the “Administration” page and click on “DataSHIELD” section,  
 2.	Click “Add Permission” in the “Permissions” section, and select "Add user permission"/“Add group permission”, depending on your setup earlier. 
 3.	Type the name of the user/group you defined, 
 5.	Leave the default selection of “Use” and save.
-<img width="498" alt="Screenshot 2024-11-27 at 10 49 44" src="https://github.com/user-attachments/assets/7a7e57ec-4d45-413a-96ea-f5182ff5e5f2">
+
+<img width="504" height="358" alt="perimission_datashield" src="https://github.com/user-attachments/assets/ee2d557d-9370-4888-b4fd-0619f0c7c96e" />
 
 Now all the members of the group are allowed to execute the provided methods. The access can be revoked at any time.
 
