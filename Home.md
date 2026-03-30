@@ -272,7 +272,7 @@ The imported data dictionary should appear now in the project’s table section.
 
 <img width="1180" alt="Screenshot 2025-04-10 at 17 19 58" src="https://github.com/user-attachments/assets/c78ef5f7-bb42-4a87-8d5f-eb430b28b616" />
 
-   - Enter the name of the table (STUDYNAME_PX) in destination table and click on “CONTINUE”.
+   - Enter the name of the table (STUDYNAME_PX) in destination table and click on “CONTINUE”. (Important: make sure that the destination table name is the same as the table name that is indicated in the list of the tables in Tables -> Dictionary -> Name column and that you have indicated the correct Field separator.)
 
 <img width="744" alt="Screenshot 2025-04-10 at 17 20 48" src="https://github.com/user-attachments/assets/8e4e4672-cfa1-4f3b-a5d1-f86537c57473" />
 
