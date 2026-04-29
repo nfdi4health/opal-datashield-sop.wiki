@@ -135,8 +135,7 @@ In case you install an R package via the opal UI and succeeds but the package do
 1. check R logs in administration→ R and /var/log/rock/Rserve.log. Probably cmake package is missing and needs to be installed manually on the server with sudo apt install cmake.
 2. Restart the deamon: sudo systemctl daemon-reload
 3. Restart rock and opal: 
-sudo systemctl restart rock
-sudo systemctl restart opal
+sudo systemctl restart rock and sudo systemctl restart opal
 
 In case you keep having the same problem check for other packages that could also be missing: i.e.: sudo apt install libuv1-dev
 #### Upgrade
