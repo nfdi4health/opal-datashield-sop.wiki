@@ -128,7 +128,17 @@ During this step you will be asked to set a strong password, which you will need
 
 ![cran_github](https://github.com/user-attachments/assets/8c63ec16-05d4-4d97-8c48-7f8945852dc7)
 
+#### Troubleshooting
 
+In case you install an R package via the opal UI and succeeds but the package does not appear on the list in Administration → Packages:
+
+1. check R logs in administration→ R and /var/log/rock/Rserve.log. Probably cmake package is missing and needs to be installed manually on the server with sudo apt install cmake.
+2. Restart the deamon: sudo systemctl daemon-reload
+3. Restart rock and opal: 
+sudo systemctl restart rock 
+sudo systemctl restart opal
+
+In case you keep having the same problem check for other packages that could also be missing: i.e.: sudo apt install libuv1-dev
 #### Upgrade
 If you installed Opal via the Debian package, you may update it using the command:
 ```
