@@ -35,7 +35,10 @@ This is the Standard Operating Procedure (SOP) for Installing and Configuring Op
 
 Opal is a data management application that is integrated with R. It is implemented with DataSHIELD (a series of R packages) which allows advanced statistical data analysis across multiple studies without sharing and disclosing any individual-level data. 
 
-If needed, you can find the official Opal documentation here: https://opaldoc.obiba.org/en/latest/. For troubleshooting and addressing software issues you can go here: https://groups.google.com/g/obiba-users or https://github.com/obiba/opal/issues. 
+If needed, you can find the official Opal documentation here: 
+https://opaldoc.obiba.org/en/latest/. 
+For troubleshooting and addressing software issues you can go here: 
+https://groups.google.com/g/obiba-users or https://github.com/obiba/opal/issues. 
 
 This SOP is for internal use within NFDI4Health and will get updated with the progression of NFDI4Health. If you have any feedback for the SOP or require support, please contact me at [Konstantinos.Tzanakis@mdc-berlin.de](mailto:Konstantinos.Tzanakis@mdc-berlin.de).
 
@@ -54,6 +57,7 @@ Recommended Operating system: RedHat/CentOS
 -	4GB or more RAM
 
 Since every institute has their own hardware preferences/requirements, we present the following options based on the official Opal documentation[^2]:
+
 1)	Native installation
     - Debian package installation (Linux based operating systems) or
     - RPM package installation (Red Hat Linux based operating systems) 
@@ -69,7 +73,8 @@ The person who is setting up Opal/DataSHIELD needs to have administrative rights
 1)	Install Java 21 if it’s not already installed. For installing JDK 21 for your operating system, reference: [https://www.oracle.com/java/technologies/downloads/?er=221886#java21](https://www.oracle.com/java/technologies/downloads/?er=221886#java21).
 2)	Install and configure the database[^3] : Opal uses a database for storing data. Currently the supported SQL database engines are MySQL, MariaDB and PostgreSQL. Here we are suggesting MySQL >= 5.5.x but the other supported databases also work.
     - Reference for installing MySQL based on your operating system: https://dev.mysql.com/downloads/mysql/.
-    - For Post-installation Set up and Testing follow this: https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/default-privileges.html
+    - For Post-installation Set up and Testing follow this: 
+https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/default-privileges.html
     - Create the databases: A fully operational Opal server requires to have at least two different databases registered for identifiers mapping storage and data storage (at least one is required).
       - Log into the database shell with the root password you set before:
         ```
