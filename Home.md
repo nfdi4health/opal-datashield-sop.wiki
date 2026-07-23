@@ -37,7 +37,7 @@ Opal is a data management application that is integrated with R. It is implement
 
 If needed, you can find the official Opal documentation here: https://opaldoc.obiba.org/en/latest/. For troubleshooting and addressing software issues you can go here: https://groups.google.com/g/obiba-users or https://github.com/obiba/opal/issues. 
 
-This SOP is for internal use within NFDI4Health and will get updated with the progression of NFDI4Health. If you have any feedback for the SOP or require support, please contact me at [sofiamaria.siampani@mdc-berlin.de](mailto:sofiamaria.siampani@mdc-berlin.de).
+This SOP is for internal use within NFDI4Health and will get updated with the progression of NFDI4Health. If you have any feedback for the SOP or require support, please contact me at [Konstantinos.Tzanakis@mdc-berlin.de](mailto:Konstantinos.Tzanakis@mdc-berlin.de).
 
 OBiBa software are open source and made available under the GPL3 licence. OBiBa software are free of charge.
 
