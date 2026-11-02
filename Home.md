@@ -206,9 +206,6 @@ https://localhost:8443
 
 #### Upgrade
 
-\mbox{}
-\vspace{-0.3em}
-
 Change the docker image version and restart the docker container. If the opal-home directory was mounted in user space, it will be reused.
 
 ## Native Installation
