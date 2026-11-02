@@ -71,6 +71,10 @@ Both options are fine for the Federated Analysis to take place but we recommend 
 
 The person who is setting up Opal/DataSHIELD needs to have administrative rights on the server(s). 
 
+## Installation using Docker
+
+OBiBa is an early adopter of the Docker technology, providing its own images from the Docker Hub repository. The Docker platform runs natively on Linux (on x86-64, ARM and many other CPU architectures) and on Windows (x86-64). For maintenance purposes we recommend a Docker installation but before proceeding with this option, make sure that this technology matches your institute’s security needs[^6]. 
+
 ### Docker Image Installation
 
 1)	Install Docker[^7]. 
