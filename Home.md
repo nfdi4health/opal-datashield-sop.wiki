@@ -71,11 +71,11 @@ Both options are fine for the Federated Analysis to take place but we recommend 
 
 The person who is setting up Opal/DataSHIELD needs to have administrative rights on the server(s). 
 
-## Installation using Docker
+### Installation using Docker
 
 OBiBa is an early adopter of the Docker technology, providing its own images from the Docker Hub repository. The Docker platform runs natively on Linux (on x86-64, ARM and many other CPU architectures) and on Windows (x86-64). For maintenance purposes we recommend a Docker installation but before proceeding with this option, make sure that this technology matches your institute’s security needs[^6]. 
 
-### Docker Image Installation
+#### Docker Image Installation
 
 1)	Install Docker[^7]. 
 2)	Open a text editor (e.g. Notepad) on your machine and paste the following: 
@@ -162,7 +162,7 @@ http://localhost:8880
 9)	Go to “Administration” > “Databases” and confirm that the databases are successfully configured and connected.
 10)	Go to “Administration”>”DataSHIELD” and confirm that “dsBase” is installed. The initial set up is now complete.
 
-### Easy-opal Installation
+#### Easy-opal Installation
 
 Easy-opal is a python-based command-line tool to deploy and manage OBiBa Opal environments with Docker. Please, also refer to the documentation of easy-opal under [https://github.com/isglobal-brge/easy-opal](https://github.com/isglobal-brge/easy-opal).
 
@@ -204,12 +204,12 @@ https://localhost:8443
 5)	Go to “Administration” > “Databases” and confirm that the databases are successfully configured and connected.
 6)	Go to “Adminstration”>”DataSHIELD” and verify that “dsBase” is installed. The initial set up is now complete.
 
-#### Upgrade
+##### Upgrade
 
 Change the docker image version and restart the docker container. If the opal-home directory was mounted in user space, it will be reused.
 
-## Native Installation
-### Server Software Requirements
+### Native Installation
+#### Server Software Requirements
 
 1)	Install Java 21 if it’s not already installed. For installing JDK 21 for your operating system, reference: [https://www.oracle.com/java/technologies/downloads/?er=221886#java21](https://www.oracle.com/java/technologies/downloads/?er=221886#java21).
 2)	Install and configure the database[^3] : Opal uses a database for storing data. Currently the supported SQL database engines are MySQL, MariaDB and PostgreSQL. Here we are suggesting MySQL >= 5.5.x but the other supported databases also work.
@@ -236,7 +236,7 @@ Change the docker image version and restart the docker container. If the opal-ho
         ```
 3) Install R >= 4.x: Reference this for installing R and recommended packages (r-base, r-dev) based on your operating system: https://cran.r-project.org/.
 
-### Installation of Opal & Rock (R Server configured for Opal)
+#### Installation of Opal & Rock (R Server configured for Opal)
 
 4)	Install Opal and Rock[^4]. For Rock, both Java and R must be installed on the same host.
     - For Debian: [https://www.obiba.org/pages/pkg/](https://www.obiba.org/pages/pkg/)
@@ -244,7 +244,7 @@ Change the docker image version and restart the docker container. If the opal-ho
 
 You will be asked to set a strong password, which you will need later to login as administrator into Opal’s web UI. The password must contain at least 8 characters, with at least one digit, one upper case alphabet, one lower case alphabet, one special character (which includes @#$%^&+=!) and no white space.
 
-### Configuration
+#### Configuration
 
 5)	Edit this file: OPAL_HOME/conf/opal-config.properties to match your server needs. (https://opaldoc.obiba.org/en/latest/admin/configuration.html). 
 6)	Set up Reverse Proxy Configuration (e.g. Apache[^5])  and replace Opal’s default certificate with a valid one in order to match your institute’s security needs.
@@ -256,14 +256,14 @@ You will be asked to set a strong password, which you will need later to login a
 
 <img width="598" height="488" alt="1" src="https://github.com/user-attachments/assets/f0a3a87d-a7dd-4b17-ae5f-c81f2f8ac920" />
 
-#### Database Configuration
+##### Database Configuration
 
 9)	Go to “Administration” > “Databases”. In the "Identifiers Database" section, click on "Register" and select the database type that you set up (“SQL” or “MongoDB”). Input information for the database: provide the name of the database along with connection information (URL, username, and password) and save the settings. Do the same for the “Data Databases”. Upon successful configuration a notification in blue box pop ups saying “Connection successful”.
 
 <img width="499" height="326" alt="3" src="https://github.com/user-attachments/assets/d309d4ff-ad52-4512-95bf-2bf426802127" />
 <img width="500" height="579" alt="2" src="https://github.com/user-attachments/assets/0b8ee33f-6348-4c1d-9081-995e5cccb8fc" />
 
-#### Installing DataSHIELD packages
+##### Installing DataSHIELD packages
 
 10) Go to “Adminstration”>"General Settings" and edit the configuration section. Enable the "Allow R packages management" and click "Save".
 
@@ -271,7 +271,7 @@ You will be asked to set a strong password, which you will need later to login a
 
 <img width="969" height="360" alt="4" src="https://github.com/user-attachments/assets/db8d80ce-a0c6-43f3-87b6-41736656d0ae" />
 
-#### Troubleshooting
+##### Troubleshooting
 
 In case you install an R package via the opal UI and succeeds but the package does not appear on the list in Administration → Packages:
 
@@ -282,7 +282,7 @@ sudo systemctl restart rock and sudo systemctl restart opal
 
 In case you keep having the same problem check for other packages that could also be missing: i.e.: sudo apt install libuv1-dev
 
-#### Upgrade
+##### Upgrade
 
 If you installed Opal via the Debian package, you may update it using the command:
 ```
@@ -293,13 +293,13 @@ If you installed Opal via the RPM package, you may update it using the command:
 yum install opal-server
 ```
 
-# Importing the dataset
+## Importing the dataset
 After the harmonization process, you will end up having two files:
 
 1.	a data dictionary in an xls/xlsx format e.g. STUDYNAME_PX_DD.xlsx
 2.	a harmonized dataset in a CSV format e.g. STUDYNAME_PX_harmonized.csv
 
-## Creating a project
+### Creating a project
 In Opal, a project is a workspace for managing data. It is required to create a project before importing data into Opal.
 
 1)	Go to the “Projects” page.
@@ -312,12 +312,13 @@ In Opal, a project is a workspace for managing data. It is required to create a 
 
 <img width="539" height="719" alt="5" src="https://github.com/user-attachments/assets/677688d3-e68c-44a5-a6aa-973f53c1cd2b" />
 
-## Uploading the dataset and data dictionary
+### Uploading the dataset and data dictionary
+
 4)	These two files need to be uploaded before they can be imported. For that purpose, Opal has a "file system" where the data files can be uploaded. From the "Dashboard" page, click on "Files": Navigate to the projects/NFDI4Health directory. Click on the "Upload" button; this will open an "Upload" window which allows you to select a file to upload from your computer. Click on "Choose File" and select the data dictionary (STUDYNAME_PX_DD.xlsx) and the dataset files(STUDYNAME_PX_harmonized.csv). Once done, click on the "ADD" button. 
 
 <img width="1154" height="681" alt="6" src="https://github.com/user-attachments/assets/eb3bbe46-ebb6-413c-8a78-db10bc5eab04" />
 
-## Importing the dataset
+### Importing the dataset
 5)	Go to this project’s table section on the left sidebar.
 6)	Click on “+”, select “Add/update some tables” and click the "select" button of the pop up window.
 
@@ -352,8 +353,8 @@ The imported data dictionary should appear now in the project’s table section.
      
 <img width="1166" height="401" alt="13" src="https://github.com/user-attachments/assets/eecf556b-c2eb-4d80-95be-39400015e9ca" />
 
-# Creating Users and Setting DataSHIELD permissions
-## Creating an Opal user
+## Creating Users and Setting DataSHIELD permissions
+### Creating an Opal user
 Once your harmonized dataset is imported, the researchers have to be given permissions for performing federated analysis.
 
 1. Open Opal web interface and login as administrator, 
@@ -368,7 +369,7 @@ Once your harmonized dataset is imported, the researchers have to be given permi
 
 To add more users, repeat the steps above.
 
-## Setting DataSHIELD permissions
+### Setting DataSHIELD permissions
 The users have to get access to functions provided by DataSHIELD. Take the following steps to set it up:
 
 1.	Go back to the “Administration” page and click on “DataSHIELD” section,
@@ -380,7 +381,7 @@ The users have to get access to functions provided by DataSHIELD. Take the follo
 
 In case the “Add group permission” was selected earlier, now all the members of the group are allowed to execute the provided methods. The access can be revoked at any time.
 
-## Setting Data Permissions
+### Setting Data Permissions
 To make data visible for analyses, access privileges for the table have to be configured:
 
 1.	Go to the project page, “Tables” section, 
@@ -395,7 +396,6 @@ After saving the settings, all the group users get the ability to run DataSHIELD
 
 Thank you very much for installing Opal/DataSHIELD. Please, inform the analyst when the data upload is finished and let them know of the password in a secure manner.
 
-## References
 [^1]: https://www.obiba.org/pages/products/opal/
 [^2]: https://opaldoc.obiba.org/en/latest/
 [^3]: https://opaldoc.obiba.org/en/latest/web-user-guide/administration/databases.html#databases
