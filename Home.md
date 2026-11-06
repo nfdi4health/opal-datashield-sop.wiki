@@ -292,13 +292,17 @@ yum install opal-server
 
 ### Installing DataSHIELD packages
 
-1) Go to “Adminstration”>"General Settings" and edit the configuration section. Enable the "Allow R packages management" and click "Save".
+1) After the installation and configuration is complete, depending on the installation method please go to https://<host>:port and sign in with ‘administrator’ as username and the Opal password you set previously.
 
-2) Go to “Adminstration”>”DataSHIELD”. Click on “Install”>"Install R package". Currently, two installation options are available: via CRAN (a.) or GitHub (b.). Choose the “CRAN” option and enter dsBase in the package name field. The dsBase package should be installed by every Data Holding Organisation (DHO), as it provides the core server-side functionality required for DataSHIELD analyses. Additional DataSHIELD packages may be required depending on the planned analyses. In such cases, data analysts will contact the respective DHOs and request the installation of the necessary packages. Click “Install” and wait for the installation to complete. In case a docker installation was performed then the dsBase package is already listed in the packages list. 
+<img width="598" height="488" alt="1" src="https://github.com/user-attachments/assets/f0a3a87d-a7dd-4b17-ae5f-c81f2f8ac920" />
+
+2) Go to “Adminstration”>"General Settings" and edit the configuration section. Enable the "Allow R packages management" and click "Save".
+
+3) Go to “Adminstration”>”DataSHIELD”. Click on “Install”>"Install R package". Currently, two installation options are available: via CRAN (a.) or GitHub (b.). Choose the “CRAN” option and enter dsBase in the package name field. The dsBase package should be installed by every Data Holding Organisation (DHO), as it provides the core server-side functionality required for DataSHIELD analyses. Additional DataSHIELD packages may be required depending on the planned analyses. In such cases, data analysts will contact the respective DHOs and request the installation of the necessary packages. Click “Install” and wait for the installation to complete. In case a docker installation was performed then the dsBase package is already listed in the packages list. 
 
 <img width="969" height="360" alt="4" src="https://github.com/user-attachments/assets/db8d80ce-a0c6-43f3-87b6-41736656d0ae" />
 
-3) After the installation of the package go to “Adminstration”>”DataSHIELD” in the profiles section and make sure that the default profile is activated. In the settings section below, you should be able to see a list with the aggregate functions. In case they are not visible, click on the initialize button, select all the packages that will get their methods and options applied to this profile and click on "Initialize". The aggregate functions are now visible.
+4) After the installation of the package go to “Adminstration”>”DataSHIELD” in the profiles section and make sure that the default profile is activated. In the settings section below, you should be able to see a list with the aggregate functions. In case they are not visible, click on the initialize button, select all the packages that will get their methods and options applied to this profile and click on "Initialize". The aggregate functions are now visible.
 
 #### Troubleshooting
 
