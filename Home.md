@@ -71,6 +71,23 @@ Both options are fine for the Federated Analysis to take place but we recommend 
 
 The person who is setting up Opal/DataSHIELD needs to have administrative rights on the server(s). 
 
+
+### External Access to Opal/DataSHIELD
+
+To enable federated analyses using DataSHIELD, the Opal server must be accessible to authorized researchers from outside the data-holding organisation's (DHO) internal network. This requires a secure network configuration that allows external HTTPS connections while protecting the institution's internal infrastructure and sensitive data.
+
+The configuration should be coordinated with the institution's IT department and follow its security policies. Where appropriate, external access can be provided through a demilitarised zone (DMZ), a network segment that separates externally accessible services from the internal institutional network.
+
+Two possible configurations are:
+
+1) HTTPS through a reverse proxy (recommended): A reverse proxy server (e.g., NGINX or Apache[^5]) handles incoming HTTPS connections and forwards requests to the internal Opal server via HTTP or HTTPS. This allows the institution to manage TLS certificates, control external access and keep the Opal server from being directly exposed to the internet. If HTTP is used internally, communication between the reverse proxy and Opal must remain within a trusted, protected network.
+
+2) Direct HTTPS access: Alternatively, Opal can be configured to handle HTTPS connections directly, without a separate reverse proxy. This requires a valid TLS certificate, which may be issued by the institution's certificate authority or a public certificate authority such as Let's Encrypt. Certificate renewal and secure HTTPS configuration must be maintained by the institution.
+
+For further information, please refer to the official Opal configuration documentation, particularly the section on reverse proxy configuration at [https://opaldoc.obiba.org/en/latest/admin/configuration.html#reverse-proxy-configuration](https://opaldoc.obiba.org/en/latest/admin/configuration.html#reverse-proxy-configuration).
+
+**Important**: Before enabling external access, the DHO should consult its IT department to ensure that the configuration meets institutional security requirements. Only necessary services and ports should be externally accessible; databases, Rock and internal administration services should remain protected.
+
 ### Installation using Docker
 
 OBiBa is an early adopter of the Docker technology, providing its own images from the Docker Hub repository. The Docker platform runs natively on Linux (on x86-64, ARM and many other CPU architectures) and on Windows (x86-64). For maintenance purposes we recommend a Docker installation but before proceeding with this option, make sure that this technology matches your institute’s security needs[^6]. 
@@ -144,23 +161,22 @@ networks:
 
 **Important:** The above Docker Compose configuration is based on the official OBiBa Opal documentation and provides an initial Opal/DataSHIELD environment. Before using it with individual-level health data, you must adapt the configuration to your institution's infrastructure and security requirements, particularly regarding HTTPS, network access, authentication and data storage.
 
-3)	Reference this https://opaldoc.obiba.org/en/latest/admin/installation .html#docker-image-installation to check all environment variables. Adjust the values, making sure, you are using strong passwords. The password must contain at least 8 characters, with at least one digit, one upper case alphabet, one lower case alphabet, one special character (which includes @#$%^&+=!) and no white space.
-4)	Save the file as “docker-compose.yml”. 
-5)	Open the command line in your machine and run the following command in the directory where the docker-compose.yml file is stored.
+3)	Reference this [https://opaldoc.obiba.org/en/latest/admin/installation.html#docker-image-installation](https://opaldoc.obiba.org/en/latest/admin/installation.html#docker-image-installation) to check all environment variables. Adjust the values, making sure, you are using strong passwords. The password must contain at least 8 characters, with at least one digit, one upper case alphabet, one lower case alphabet, one special character (which includes @#$%^&+=!) and no white space.
+4)	Save the file as “docker-compose.yml” and run the following command on the command line in the directory where the file is stored.
 ```
 docker compose -f docker-compose.yml up -d
 ```
-This downloads the required Docker images and starts Opal, PostgreSQL and Rock.
+This downloads the required images and starts Opal, PostgreSQL and Rock.
 
-6) Before using Opal in production, configure HTTPS with a valid TLS certificate according to your institution's IT security requirements. This can be achieved through an institutional reverse proxy (e.g., Apache or NGINX) or by configuring HTTPS directly in Opal.
-7)	Now Opal is ready for the first login. In this specific example for local testing, the Opal’s administrative web interface can be accessed with any modern web browser by addressing:
+5) Before using Opal in production, configure HTTPS with a valid TLS certificate according to your institution's IT security requirements. This can be achieved through an institutional reverse proxy (e.g., NGINX or Apache[^5]) or by configuring HTTPS directly in Opal.
+6)	Now Opal is ready for the first login. In this specific example for local testing, the Opal’s administrative web interface can be accessed with any modern web browser by addressing:
 ```
 http://localhost:8880
 ```
 
-8)	The first site you will see is the login page. Sign in with ‘administrator’ as username and the Opal password you set previously.
-9)	Go to “Administration” > “Databases” and confirm that the databases are successfully configured and connected.
-10)	Go to “Administration”>”DataSHIELD” and confirm that “dsBase” is installed. The initial set up is now complete.
+7)	The first site you will see is the login page. Sign in with ‘administrator’ as username and the Opal password you set previously.
+8)	Go to “Administration” > “Databases” and confirm that the databases are successfully configured and connected.
+9)	Go to “Administration”>”DataSHIELD” and confirm that “dsBase” is installed. The initial set up is now complete.
 
 #### Easy-opal Installation
 
@@ -242,12 +258,12 @@ Change the docker image version and restart the docker container. If the opal-ho
     - For Debian: [https://www.obiba.org/pages/pkg/](https://www.obiba.org/pages/pkg/)
     - For RPM package installation: [https://www.obiba.org/pages/rpm/](https://www.obiba.org/pages/rpm/)
 
-You will be asked to set a strong password, which you will need later to login as administrator into Opal’s web UI. The password must contain at least 8 characters, with at least one digit, one upper case alphabet, one lower case alphabet, one special character (which includes @#$%^&+=!) and no white space.
+You will be asked to set a strong password, which is needed later to login as administrator into Opal’s web UI. The password must contain at least 8 characters, with at least one digit, one upper case alphabet, one lower case alphabet, one special character (i.e. @#$%^&+=!) and no white space.
 
 #### Configuration
 
-5)	Edit this file: OPAL_HOME/conf/opal-config.properties to match your server needs. (https://opaldoc.obiba.org/en/latest/admin/configuration.html). 
-6)	Set up Reverse Proxy Configuration (e.g. Apache[^5])  and replace Opal’s default certificate with a valid one in order to match your institute’s security needs.
+5)	Edit OPAL_HOME/conf/opal-config.properties to match your server needs: [https://opaldoc.obiba.org/en/latest/admin/configuration.html](https://opaldoc.obiba.org/en/latest/admin/configuration.html). 
+6)	Configure secure external access according to the institution's IT security requirements, either through a reverse proxy (e.g., NGINX or Apache[^5]) or by configuring HTTPS directly in Opal using a valid TLS certificate.
 7)	Now Opal is ready for the first login. The Opal’s administrative web interface can be accessed with any modern web browser by addressing:
     ```
     https://<host>:8843
@@ -258,29 +274,10 @@ You will be asked to set a strong password, which you will need later to login a
 
 ##### Database Configuration
 
-9)	Go to “Administration” > “Databases”. In the "Identifiers Database" section, click on "Register" and select the database type that you set up (“SQL” or “MongoDB”). Input information for the database: provide the name of the database along with connection information (URL, username, and password) and save the settings. Do the same for the “Data Databases”. Upon successful configuration a notification in blue box pop ups saying “Connection successful”.
+9)	Go to “Administration” > “Databases”. In the "Identifiers Database" section, click on "Register" and select the database type that you set up (“SQL” or “MongoDB”). Input information for the database: provide the name of the database along with connection information (URL, username, and password) and save the settings. Do the same for the “Data Databases”. Upon successful configuration a notification in blue box appears.
 
 <img width="499" height="326" alt="3" src="https://github.com/user-attachments/assets/d309d4ff-ad52-4512-95bf-2bf426802127" />
 <img width="500" height="579" alt="2" src="https://github.com/user-attachments/assets/0b8ee33f-6348-4c1d-9081-995e5cccb8fc" />
-
-##### Installing DataSHIELD packages
-
-10) Go to “Adminstration”>"General Settings" and edit the configuration section. Enable the "Allow R packages management" and click "Save".
-
-11) Go to “Adminstration”>”DataSHIELD” and click on “Install”>"Install R package". Currently, two installation options are available: via CRAN (a.) or GitHub (b.). Choose the “CRAN” option and enter dsBase in the package name field. The dsBase package should be installed by every Data Holding Organisation (DHO), as it provides the core server-side functionality required for DataSHIELD analyses. Additional DataSHIELD packages may be required depending on the planned analyses. In such cases, data analysts will contact the respective DHOs and request the installation of the necessary packages. Click “Install” and wait for the installation to complete.
-
-<img width="969" height="360" alt="4" src="https://github.com/user-attachments/assets/db8d80ce-a0c6-43f3-87b6-41736656d0ae" />
-
-##### Troubleshooting
-
-In case you install an R package via the opal UI and succeeds but the package does not appear on the list in Administration → Packages:
-
-1. check R logs in administration→ R and /var/log/rock/Rserve.log. Probably cmake package is missing and needs to be installed manually on the server with sudo apt install cmake.
-2. Restart the deamon: sudo systemctl daemon-reload
-3. Restart rock and opal: 
-sudo systemctl restart rock and sudo systemctl restart opal
-
-In case you keep having the same problem check for other packages that could also be missing: i.e.: sudo apt install libuv1-dev
 
 ##### Upgrade
 
@@ -292,6 +289,25 @@ If you installed Opal via the RPM package, you may update it using the command:
 ```
 yum install opal-server
 ```
+
+### Installing DataSHIELD packages
+
+1) Go to “Adminstration”>"General Settings" and edit the configuration section. Enable the "Allow R packages management" and click "Save".
+
+2) Go to “Adminstration”>”DataSHIELD”. Click on “Install”>"Install R package". Currently, two installation options are available: via CRAN (a.) or GitHub (b.). Choose the “CRAN” option and enter dsBase in the package name field. The dsBase package should be installed by every Data Holding Organisation (DHO), as it provides the core server-side functionality required for DataSHIELD analyses. Additional DataSHIELD packages may be required depending on the planned analyses. In such cases, data analysts will contact the respective DHOs and request the installation of the necessary packages. Click “Install” and wait for the installation to complete. In case a docker installation was performed then the dsBase package is already listed in the packages list. 
+
+<img width="969" height="360" alt="4" src="https://github.com/user-attachments/assets/db8d80ce-a0c6-43f3-87b6-41736656d0ae" />
+
+3) After the installation of the package go to “Adminstration”>”DataSHIELD” in the profiles section and make sure that the default profile is activated. In the settings section below, you should be able to see a list with the aggregate functions. In case they are not visible, click on the initialize button, select all the packages that will get their methods and options applied to this profile and click on "Initialize". The aggregate functions are now visible.
+
+#### Troubleshooting
+
+In case you install an R package via the opal UI and succeeds but the package does not appear on the list in Administration → Packages:
+
+1. check R logs in administration→ R and /var/log/rock/Rserve.log. It is very likely that cmake package is missing and needs to be installed manually on the server with sudo apt install cmake. Please, check for other packages that may also be missing: i.e.: sudo apt install libuv1-dev
+2. Restart the daemon: sudo systemctl daemon-reload
+3. Restart rock and opal: 
+sudo systemctl restart rock and sudo systemctl restart opal
 
 ## Importing the dataset
 After the harmonization process, you will end up having two files:
@@ -345,7 +361,7 @@ The imported data dictionary should appear now in the project’s table section.
 
 <img width="744" height="743" alt="11" src="https://github.com/user-attachments/assets/c7ee2036-9c61-43cd-bc0b-9400263adb95" />
 
-- "Preview" the data and ensure that the value type is not Text.
+- "Preview" the data and ensure that the value type column is not Text.
 
 <img width="744" height="743" alt="12" src="https://github.com/user-attachments/assets/e6b3ff50-f1d5-4540-81e6-bd42d70435c4" />
 
