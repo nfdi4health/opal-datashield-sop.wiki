@@ -292,7 +292,11 @@ yum install opal-server
 
 ### Installing DataSHIELD packages
 
-1) After the installation and configuration is complete, depending on the installation method please go to https://<host>:port and sign in with ‘administrator’ as username and the Opal password you set previously.
+1) After the installation and configuration is complete, depending on the installation method please go to 
+```
+https://<host>:port 
+```
+and sign in with ‘administrator’ as username and the Opal password you set previously.
 
 <img width="598" height="488" alt="1" src="https://github.com/user-attachments/assets/f0a3a87d-a7dd-4b17-ae5f-c81f2f8ac920" />
 
